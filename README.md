@@ -21,7 +21,7 @@ This code is based on my MSc thesis, which explains the theory, the model and it
 | File | Description |
 |---|---|
 | `Relative_Permeability_Porous_Media.m` | Main simulation code |
-| `Master_thesis.pdf` | MSc thesis (2014) |
+| `Master thesis_Ali-Sadeghkhani.pdf` | MSc thesis (2014) |
 | `200_200_Periodic.bmp` | Porous medium, 200 × 200 pixels, porosity about 0.60 (white = pore, black = solid) |
 
 ## Requirements
@@ -67,7 +67,22 @@ The method is the one described in the thesis. The example here uses a different
 
 ## Citation
 
-If you use this code, please cite the MSc thesis above.
+If you use this code, please cite my MSc thesis:
+
+> Sadeghkhani, A. (2014). *Pore Scale Simulation of Wettability and Interfacial Tension on Two Phase Flow through Porous Media by Lattice Boltzmann Method* [Master's thesis, Petroleum University of Technology]. GitHub. https://github.com/AliSadeghkhani1990/LBM_Fluid-Flow_Porous-Media
+
+BibTeX:
+
+```bibtex
+@mastersthesis{sadeghkhani2014pore,
+  author  = {Sadeghkhani, Ali},
+  title   = {Pore Scale Simulation of Wettability and Interfacial Tension on Two Phase Flow through Porous Media by Lattice {Boltzmann} Method},
+  school  = {Petroleum University of Technology},
+  address = {Ahwaz, Iran},
+  year    = {2014},
+  url     = {https://github.com/AliSadeghkhani1990/LBM_Fluid-Flow_Porous-Media}
+}
+```
 
 ## Author
 
