@@ -8,7 +8,7 @@ This code is based on my MSc thesis, which explains the theory, the model and it
 
 > Sadeghkhani, A. (2014). *Pore Scale Simulation of Wettability and Interfacial Tension on Two Phase Flow through Porous Media by Lattice Boltzmann Method*. MSc thesis, Petroleum University of Technology, Ahwaz Faculty of Petroleum Engineering, Iran. Supervisor: Prof. Mohammad Jamialahmadi. Advisor: Dr. Bahman Moslemi.
 
-**[Read the thesis (PDF)](Master_thesis_Ali Sadeghkhani.pdf)**
+**[Read the thesis (PDF)](Master_thesis_Ali-Sadeghkhani.pdf)**
 
 ## Video
 
