@@ -22,7 +22,6 @@ This code is based on my MSc thesis, which explains the theory, the model and it
 |---|---|
 | `Relative_Permeability_Porous_Media.m` | Main simulation code |
 | `Master thesis_Ali-Sadeghkhani.pdf` | MSc thesis (2014) |
-| `LICENSE` | Licence for the code (GNU GPL v3) |
 | `200_200_Periodic.bmp` | Porous medium, 200 × 200 pixels, porosity about 0.60 (white = pore, black = solid) |
 
 ## Requirements
@@ -84,14 +83,6 @@ BibTeX:
   url     = {https://github.com/AliSadeghkhani1990/LBM_Fluid-Flow_Porous-Media}
 }
 ```
-
-## Licence and acknowledgements
-
-The code is released under the **GNU General Public License v3.0**. See the `LICENSE` file.
-
-The notation and several formulas in this code closely follow [MP-LABS](https://github.com/carlosrosales/mplabs) (Multiphase Lattice Boltzmann Suite) by Carlos Rosales Fernandez and co-authors (GNU GPL v3 or later), whose user guide is cited in the thesis. The general structure is similar to `cylinder.m`, the MATLAB lattice Boltzmann sample by Jonas Latt (GNU GPL v2 or later).
-
-The licence does not cover the thesis PDF. Please ask the author before reusing it beyond normal citation.
 
 ## Author
 
