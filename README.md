@@ -1,14 +1,75 @@
-# LBM_Fluid-Flow_Porous-Media
+# Two-Phase Flow in 2D Porous Media with the Lattice Boltzmann Method
 
-**Project Description:**
+MATLAB code that simulates immiscible two-phase flow through a 2D porous medium, with user-defined wettability (contact angle) and interfacial tension. It uses a **phase-field free-energy lattice Boltzmann method** on a D2Q9 lattice.
 
-This project is based on my Master of Science Thesis which is titled "Pore Scale  Simulation of Wettability and Interfacial Tension on Two Phase Flow through Porous Media by Phase Field Free Energy Lattice Boltzmann Method". In this project two-phase flow, with defined Wettability and Interfacial Tension (IFT), is considered in 2D porous medium; the proposed 2D porous medium is uploaded as "200_200_Periodic" name in this repository.
+## MSc thesis
 
-**How to Run the Project:**
+This code is based on my MSc thesis, which explains the theory, the model and its validation:
 
-For running the project, you should follow the next instructions:
-1. Download the repository on your PC. 
-2. Then copy and paste the **directory** of defined porous medium "200_200_Periodic.bmp" in line number 39 of "Relative_Permeability_Porous_Media.m" code (It's already "C:\Users\SONY\Desktop\LBM Study\Porous Media\200_200_Periodic.bmp"). 
-3. For setting the saturation value of Wet Phase you can change it in line number 17 of the code, and the non-Wet saturation will be updated automatically.
-4. For defining the value of Wettability of the wet phase to desired one (0-180 degree) you can change it in line number 18 of the code. The wettability is defind as the contact angle of a droplet on a solid surface.  
-6. Then you can run the code.
+> Sadeghkhani, A. (2014). *Pore Scale Simulation of Wettability and Interfacial Tension on Two Phase Flow through Porous Media by Lattice Boltzmann Method*. MSc thesis, Petroleum University of Technology, Ahwaz Faculty of Petroleum Engineering, Iran. Supervisor: Prof. Mohammad Jamialahmadi. Advisor: Dr. Bahman Moslemi.
+
+**[Read the thesis (PDF)](Master_thesis.pdf)**
+
+## Video
+
+[![LBM simulation of two-phase flow in porous media](https://img.youtube.com/vi/dyUztDz-DHA/hqdefault.jpg)](https://www.youtube.com/watch?v=dyUztDz-DHA)
+
+[Watch the simulation on YouTube](https://www.youtube.com/watch?v=dyUztDz-DHA)
+
+## Files
+
+| File | Description |
+|---|---|
+| `Relative_Permeability_Porous_Media.m` | Main simulation code |
+| `Master_thesis.pdf` | MSc thesis (2014) |
+| `200_200_Periodic.bmp` | Porous medium, 200 × 200 pixels, porosity about 0.60 (white = pore, black = solid) |
+
+## Requirements
+
+- MATLAB
+- Image Processing Toolbox (for `im2bw`)
+
+## How to run
+
+1. Download or clone this repository.
+2. Open the folder in MATLAB, so that the code and the `.bmp` file are both in the current folder.
+3. Set the parameters below if you want to change them.
+4. Run `Relative_Permeability_Porous_Media.m`.
+
+The phase distribution is plotted every `tplot` steps. The run stops when the solution converges or after `maxT` steps, which can take many hours.
+
+For a quick first test, set `sw=0.5` and `maxT=6000`. The two fluids separate clearly within this time. At `sw=0.8` they separate much more slowly.
+
+## Main parameters
+
+| Parameter | Line | Default | Meaning |
+|---|---|---|---|
+| `maxT` | 12 | 200000 | Maximum number of time steps |
+| `tplot` | 13 | 100 | Steps between plots |
+| `sw` | 17 | 0.8 | Wetting-phase saturation (non-wetting is `1 - sw`) |
+| `contact_angle` | 18 | 30 | Contact angle in degrees (0 to 180) |
+| `tau1` | 27 | 0.7 | Relaxation time of the wetting fluid (sets its viscosity) |
+| `tau2` | 33 | 1.7 | Relaxation time of the non-wetting fluid (sets its viscosity) |
+| `IntWidth` | 89 | 4 | Interface width |
+| `sigma` | 89 | 0.003 | Interfacial tension |
+| `fx` | 92 | 1.5e-5 | Body force that drives the flow |
+
+All values are in lattice units.
+
+## Output
+
+- **Plot:** the order parameter `phi`. Positive values are the wetting phase, negative values are the non-wetting phase.
+- **`kabs_p*` and `kabs_n*`:** the permeability to the wetting (`p`) and non-wetting (`n`) phase, measured at cross-sections of the domain. To get relative permeability, divide by the absolute permeability from a single-phase simulation of the same medium. `NaN` means that the phase is not present at that cross-section.
+
+## Relation to the thesis
+
+The method is the one described in the thesis. The example here uses a different porous medium (200 × 200, porosity about 0.60) from the thesis (100 × 100, porosity 0.75) and different parameter values, so it does not reproduce the thesis figures directly.
+
+## Citation
+
+If you use this code, please cite the MSc thesis above.
+
+## Author
+
+Ali Sadeghkhani, University of Leeds
+[Google Scholar](https://scholar.google.com/citations?user=62wTUeUAAAAJ)
